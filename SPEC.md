@@ -214,7 +214,7 @@ portfolio/
 ## Content Source
 All content sourced from: `Sahan Ranmuthu - Resume.md`
 - Personal details, education, experience, skills, publications, references
-- Contact: sahanranmuthu@gmail.com, +94 77 123 4567, Colombo, Sri Lanka
+- Contact: sahan.a.ranmuthu@gmail.com, +94 77 123 4567, Kandy, Sri Lanka
 - LinkedIn: linkedin.com/in/sahanranmuthu
 - GitHub: github.com/sahanranmuthu
 - Google Scholar: scholar.google.com/citations?user=...
